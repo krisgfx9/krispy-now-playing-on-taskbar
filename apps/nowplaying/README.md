@@ -5,6 +5,9 @@
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/krisgfx9)
 [![Join our Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/ZgDDUPP8ye)
 [![Star on GitHub](https://img.shields.io/github/stars/krisgfx9/krispy-now-playing-on-taskbar?style=flat&logo=github&label=Star)](https://github.com/krisgfx9/krispy-now-playing-on-taskbar)
+[![Share on Reddit](https://img.shields.io/badge/Reddit-Share-FF4500?logo=reddit&logoColor=white)](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fkrisgfx9%2Fkrispy-now-playing-on-taskbar&title=Now%20Playing%3A%20cover%20art%20and%20media%20buttons%20for%20what%27s%20playing%2C%20on%20the%20Windows%20taskbar)
+[![Report a bug](https://img.shields.io/badge/Report-a%20bug-2EA44F?logo=github&logoColor=white)](https://github.com/krisgfx9/krispy-now-playing-on-taskbar/issues/new)
+[![Help translate](https://img.shields.io/badge/Help-translate-6F42C1?logo=googletranslate&logoColor=white)](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/pull/129)
 
 `NowPlaying.exe`, part of [Krispy Tools](../../docs/krispy-tools.md): the cover art, title and artist of whatever
 Windows is playing, with previous / play-pause / next buttons, on the taskbar or floating on the desktop. The strip
