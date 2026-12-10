@@ -1,0 +1,36 @@
+#include <winver.h>
+#include "version.h"  // build/version.h (the build passes --include-dir build)
+
+// Now Playing's icon (make_icon.py draws it): the exe, the optional tray icon.
+1 ICON "app.ico"
+1 24 "app.manifest"
+
+// The built-in UI languages: lang\*.txt joined by the build, only the phrases Now Playing uses
+// (scripts/filter-languages.ps1; read by shared/i18n.cpp).
+LANGS RCDATA "nowplaying_languages.txt"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION WB_VERSION_RESOURCE
+PRODUCTVERSION WB_VERSION_RESOURCE
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "BatteryHub contributors"
+      VALUE "FileDescription", "Now Playing"
+      VALUE "InternalName", "NowPlaying"
+      VALUE "LegalCopyright", "Copyright (C) 2026 BatteryHub contributors"
+      VALUE "ProductName", "Krispy Tools"
+      VALUE "FileVersion", WB_VERSION_STRING
+      VALUE "ProductVersion", WB_VERSION_STRING
+      VALUE "OriginalFilename", "NowPlaying.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
